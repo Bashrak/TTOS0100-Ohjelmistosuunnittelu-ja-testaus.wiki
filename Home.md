@@ -43,7 +43,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 ## Asiakaspolku (Customer Journey)
 
@@ -68,7 +68,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
@@ -138,7 +138,7 @@
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -170,7 +170,7 @@
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -189,7 +189,6 @@
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
