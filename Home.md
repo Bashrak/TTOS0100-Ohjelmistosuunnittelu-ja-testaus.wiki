@@ -26,11 +26,11 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo Sahari
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Lassi Oja
 
 ## Asiakastarina
 
