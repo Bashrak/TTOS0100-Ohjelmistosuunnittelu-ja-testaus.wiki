@@ -23,6 +23,7 @@
 
 ### Palvelukuvaus
 
+Ohjelma mahdollistaa opinäytetyön web-sivun kautta ja se menee arvioijille, he voivat web sivun kautta tehdä ilmoituksen arvioinnin valmistumisesta tai että opintotyössä tarvitaan korjauksia. 
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -34,7 +35,7 @@ Lassi Oja
 
 ## Asiakastarina
 
-
+Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen on kehitetty uusi menetelmä täysin sähköisesti toteuttuna. Otto kirjautuu palveluun sisään omalla opiskelija tunnuksella ja koska hän on ilmoittanut sähköpostilla opinäytetyön tarkastaja opettajalle että työ on palautus kelpoinen, hän on saanut kertakäyttöisen ja aika rajatun salasanan. Hän kirjautuu palveluun ja palauttaa opinäytetyön arvioitavaksi. Ja sitten alkaakin odottelu, kun hän odottaa arvioinnin valmistumista. Määrittelemättömän ajan kuluttua Otto Opiskelija saa sähköpostiinsa ilmoituksen että opinäytetyö on arvioitu ja tarvitsisi pari korjausta. Otto tekee korjaukset ja ilmoittaa taas opettajalle että työ on palautuskelpoinen ja saa uuden salasanan ja palauttaa korjatun työn. Taas alkaa odottelu mutta sen päätyttyä opettajalta on tullut sähköposti että opinäyte työ on arvioitu ja hyväksytty.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
