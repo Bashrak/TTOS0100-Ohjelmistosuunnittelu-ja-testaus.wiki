@@ -43,13 +43,13 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 ## Sidosryhmäkuva (Stakeholder map)
 
 
-
+![](https://i.imgur.com/gAjaVcP.png)
 
 
 ## Asiakaspolku (Customer Journey)
 
 
-![](https://i.imgur.com/gAjaVcP.png)
+
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
