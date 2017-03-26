@@ -41,12 +41,12 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 
 ### Profiilikuvaukset
 
-[Opiskelija](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija)
-[Tilaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Tilaaja)
-[Vertainen](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Vertainen)
-[1. Ohjaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/1.-Ohjaaja)
-[2. Ohjaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/2.-Ohjaaja)
-[Koulutusvastaava](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Koulutusvastaava)
+* [Opiskelija](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija)
+* [Tilaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Tilaaja)
+* [Vertainen](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Vertainen)
+* [1. Ohjaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/1.-Ohjaaja)
+* [2. Ohjaaja](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/2.-Ohjaaja)
+* [Koulutusvastaava](https://github.com/Bashrak/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/wiki/Koulutusvastaava)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
