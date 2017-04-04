@@ -65,9 +65,9 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Opiskelija saa kertäkayttöisen salasanan | Tietoturva | Kaikki | 
+| GENREQ002 | Opiskelija voi palauttaa opinäytetyönsä ohjelman kautta arvioitavaksi | Käytettävyys | Kaikki | 
+| GENREQ003 | Opiskelija voi nähdä arvioidun palautuspäivän arvijoilta | Käytettävyys | Kaikki | 
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
