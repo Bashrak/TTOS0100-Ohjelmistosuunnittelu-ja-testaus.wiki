@@ -57,7 +57,7 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 ## Asiakaspolku (Customer Journey)
 
 
-
+![](http://i.imgur.com/ILsQDZ8.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
