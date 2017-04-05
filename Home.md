@@ -108,9 +108,7 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 
 ## Palvelu MockUp-prototyyppi
 
-Oppilaan näkymä
-
-![](https://ninjamock.com/s/K7J4L)
+![Oppilaan näkymä](https://ninjamock.com/s/K7J4L)
 
 
 
