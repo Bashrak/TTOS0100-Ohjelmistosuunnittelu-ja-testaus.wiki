@@ -110,7 +110,7 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 
 Oppilaan näkymä
 
-![]https://ninjamock.com/s/K7J4L
+![](https://ninjamock.com/s/K7J4L)
 
 
 
