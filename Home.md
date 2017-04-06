@@ -62,6 +62,8 @@ Otto Oppilas on palauttamassa opinäytetyötään ja opinäytetyön palautkseen 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
+- Ohjelma on web-pohjainen
+- Ohjelmaan kirjautiminen vaatii ajalla rajoitetutn generoidun salasanan
 
 
 
